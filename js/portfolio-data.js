@@ -40,11 +40,43 @@
 
 const PORTFOLIO = [
   {
-    src: "Assets/images/portfolio/DSC09232-Edit.jpg",
-    w: 5144, h: 3429,
+    src: "Assets/images/portfolio/DSC03997-Edit-Edit.jpg",
+    w: 5781, h: 3854,
+    cosplayer: "@Yukeshiro",
+    character: "Haniel (My Dress Up Darling)",
+    event: "PixelMania 2k26",
+    type: "Location Photoshoot",
+  },
+  {
+    src: "Assets/images/portfolio/DSC04103-Edit-Edit.jpg",
+    w: 3000, h: 2000,
+    cosplayer: "@Julianet & Queecosfail",
+    character: "Hinako & Ayakakashi (Silent Hill f)",
+    event: "PixelMania 2k26",
+    type: "Location Photoshoot",
+  },
+  {
+    src: "Assets/images/portfolio/DSC03683-Edit-Edit.jpg",
+    w: 3000, h: 2000,
+    cosplayer: "@Kisharu",
+    character: "Chisa (Wuthering Waves)",
+    event: "PixelMania 2k26",
+    type: "Location Photoshoot",
+  },
+  {
+    src: "Assets/images/portfolio/DSC02604-Edit-Edit.jpg",
+    w: 2000, h: 3000,
+    cosplayer: "@mirana_cos",
+    character: "2B (Nier: Automata)",
+    event: "PixelMania 2k26",
+    type: "Location Photoshoot",
+  },
+  {
+    src: "Assets/images/portfolio/DSC02958-Edit-Edit.jpg",
+    w: 5781, h: 3854,
     cosplayer: "@mila.jaeger_coser",
-    character: "Frieren (Frieren: Beyond Journey's End)",
-    event: "PixelMania 2k25",
+    character: "Bomb Devil Reze (Chainsaw Man)",
+    event: "PixelMania 2k26",
     type: "Location Photoshoot",
   },
   {
@@ -105,6 +137,14 @@ const PORTFOLIO = [
     alt: "EDIT ME: describe the character and scene",
     w: 5734, h: 3823,
     cosplayer: "@suika_misa", character: "Regensburg (Azur Lane)", event: "Dokomi 2026",
+    type: "Location Photoshoot",
+  },
+  {
+    src: "Assets/images/portfolio/DSC09232-Edit.jpg",
+    w: 5144, h: 3429,
+    cosplayer: "@mila.jaeger_coser",
+    character: "Frieren (Frieren: Beyond Journey's End)",
+    event: "PixelMania 2k25",
     type: "Location Photoshoot",
   },
   {
